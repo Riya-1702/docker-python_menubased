@@ -1,0 +1,10 @@
+streamlit
+psutil
+pywhatkit
+requests
+beautifulsoup4
+opencv-python
+numpy
+Pillow
+twilio
+instagrapi
